@@ -10,7 +10,7 @@ import { useTheme } from '@mui/material/styles'
 import { Add } from '@mui/icons-material'
 import { useAuth } from '../../contexts/AuthContext'
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || '';
+const API_BASE_URL = import.meta.env.API_URL || '';
 
 const CreateGroupDialog = ({ onGroupCreated }) => {
     const [open, setOpen] = useState(false)

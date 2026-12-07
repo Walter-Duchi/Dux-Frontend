@@ -4,7 +4,7 @@ import { createContext, useContext, useEffect, useState, useCallback } from 'rea
 import { useAuth } from './AuthContext'
 
 const SignalRContext = createContext({})
-const API_BASE_URL = import.meta.env.VITE_API_URL || '';
+const API_BASE_URL = import.meta.env.API_URL || '';
 
 export const useSignalR = () => useContext(SignalRContext)
 
@@ -22,7 +22,7 @@ export const SignalRProvider = ({ children }) => {
                         'Authorization': `Bearer ${token}`
                     }
                 })
-                // Si la respuesta es válida, podría tener SignalR
+                // Si la respuesta es vï¿½lida, podrï¿½a tener SignalR
                 if (response.ok || response.status === 101) {
                     console.log('SignalR parece estar disponible en el backend')
                     setIsConnected(true)
@@ -41,14 +41,14 @@ export const SignalRProvider = ({ children }) => {
         }
     }, [token, user])
 
-    // Métodos vacíos para mantener compatibilidad
+    // Mï¿½todos vacï¿½os para mantener compatibilidad
     const sendPrivateMessage = async (receiverId, content) => {
-        console.log('SignalR no disponible - enviando a través de API REST')
+        console.log('SignalR no disponible - enviando a travï¿½s de API REST')
         return false
     }
 
     const sendGroupMessage = async (groupId, content) => {
-        console.log('SignalR no disponible - enviando a través de API REST')
+        console.log('SignalR no disponible - enviando a travï¿½s de API REST')
         return false
     }
 

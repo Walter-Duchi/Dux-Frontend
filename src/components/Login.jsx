@@ -25,7 +25,7 @@ const Login = () => {
     const [loading, setLoading] = useState(false)
     const navigate = useNavigate()
     const { login } = useAuth()
-    const API_BASE_URL = import.meta.env.VITE_API_URL || '';
+    const API_BASE_URL = import.meta.env.API_URL || '';
 
     const handleSubmit = async (e) => {
         e.preventDefault()

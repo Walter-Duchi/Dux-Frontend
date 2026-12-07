@@ -9,7 +9,7 @@ import {
 } from '@mui/material'
 import { Send, Person, ArrowBack } from '@mui/icons-material'
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || '';
+const API_BASE_URL = import.meta.env.API_URL || '';
 
 const PrivateChat = () => {
     const { userId } = useParams()

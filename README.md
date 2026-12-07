@@ -116,7 +116,7 @@ npm install
 Crea un archivo `.env` en la raíz del proyecto con el siguiente contenido:
 
 ```env
-VITE_API_URL=https://dux.somee.com
+API_URL=https://dux.somee.com
 ```
 
 Este archivo ya está incluido en el repositorio con los valores correctos para conectarse al backend en producción.
@@ -143,7 +143,7 @@ npm run lint       # Ejecuta ESLint sobre todo el proyecto
 
 | Variable | Descripción | Valor por defecto |
 |---|---|---|
-| `VITE_API_URL` | URL base de la API REST y SignalR Hub | `https://dux.somee.com` |
+| `API_URL` | URL base de la API REST y SignalR Hub | `https://dux.somee.com` |
 
 Todas las variables de entorno que expone Vite al cliente deben tener el prefijo `VITE_`.
 
