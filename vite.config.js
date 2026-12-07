@@ -8,13 +8,13 @@ export default defineConfig({
         proxy: {
             // Redirige las peticiones de la API
             '/api': {
-                target: 'https://dux.somee.com',
+                target: 'https://dux.runasp.net',
                 changeOrigin: true,
                 secure: false
             },
             // Redirige las peticiones de SignalR (WebSockets)
             '/chatHub': {
-                target: 'https://dux.somee.com',
+                target: 'https://dux.runasp.net',
                 ws: true, // Habilita el soporte para WebSockets
                 changeOrigin: true,
                 secure: false
