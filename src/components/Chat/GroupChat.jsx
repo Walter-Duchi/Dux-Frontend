@@ -9,7 +9,7 @@ import {
 } from '@mui/material'
 import { Send, Group, ArrowBack } from '@mui/icons-material'
 
-const API_BASE_URL = import.meta.env.API_URL || '';
+const API_BASE_URL = import.meta.env.VITE_API_URL || '';
 
 const GroupChat = () => {
     const { groupId } = useParams()

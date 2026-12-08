@@ -4,7 +4,7 @@ import { createContext, useContext, useEffect, useState, useCallback } from 'rea
 import { useAuth } from './AuthContext'
 
 const SignalRContext = createContext({})
-const API_BASE_URL = import.meta.env.API_URL || '';
+const API_BASE_URL = import.meta.env.VITE_API_URL || '';
 
 export const useSignalR = () => useContext(SignalRContext)
 

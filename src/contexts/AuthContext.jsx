@@ -3,7 +3,7 @@
 import { createContext, useContext, useState, useEffect } from 'react'
 
 const AuthContext = createContext({})
-const API_BASE_URL = import.meta.env.API_URL || '';
+const API_BASE_URL = import.meta.env.VITE_API_URL || '';
 
 export const useAuth = () => useContext(AuthContext)
 
